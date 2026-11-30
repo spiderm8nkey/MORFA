@@ -1,5 +1,5 @@
 # MORFA
-Página web que personaliza y ajusta un modelo de zapato parametrico para todo tipo de usuario.
+Zapato parametrico para todo tipo de usuario que personaliza y ajusta el modelo a través de una plataforma web.
 ## Acerca del proyecto
 - **Grupo 07**
 - Curso: Taller 4: Problema y concepto, DIS09221_C07, 2026-2
