@@ -57,7 +57,7 @@ Una vez seleccionado el modelo deseado se orienta al usuario en la medicion de s
 Cuando el  usuario ya tiene sus parametros ideales procede a ajustar el modelo mediante la manipulacion de slider y a personalizar su apariencia.
 ### Realización
 Una vez personalizado el calzado, se imprime y se despacha el produccto hasta el usuario.
-![Texto alternativo](mgi/seis.jpeg)
+![Texto alternativo](mgi/seis.png)
 ### Bill of materials
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -70,10 +70,10 @@ Una vez personalizado el calzado, se imprime y se despacha el produccto hasta el
 | Interfaz | navegador | HTML, CSS | index.html |
 ### Dependencias
 | Blender  | 5.3  | Modelado 3D |
-### Diagrama de flujo
+
 
 ### Explicación del código
-Elegir los 3 bloques más importantes. No pegar el código completo.
+
 <!-- junto a las comillas, cambiar txt por el lenguaje: cpp, python, js, etc. -->
 #### Bloque 1
 ```.js
