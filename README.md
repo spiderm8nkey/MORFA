@@ -141,12 +141,12 @@ Después se pensó en un zapato que enviara señal de ayuda a los contactos de e
 ### Imágenes
 |  |  |  |
 | - | - | - |
-| ![proceso](./mgi/dos.jpeg) |
+| ![proceso](./mgi/seis.png) |
 ## Resultado
 Finalmente se creó una página web en la cual puedes personalizar el zapato a tu gusto y acomodarlo a tu pie a la perfección. Este resuelve el problema de la falta de innovación y producción chilena
 | | |
 | - | - |
-| ![Texto alternativo](mgi/siete.jpeg) | 
+| ![Texto alternativo](mgi/siete.png) | 
 
 ## Conclusiones
 La producción de zapatos en Chile se encuentra abandonado en el tiempo, quedándose con modelos antiguos, pero vimos como es posible innovar en esta área con ayuda de programas digitales, modernizando así la industria del calzado nacional
