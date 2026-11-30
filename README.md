@@ -146,25 +146,36 @@ Finalmente se creó una página web en la cual puedes personalizar el zapato a t
 ## Conclusiones
 La producción de zapatos en Chile se encuentra abandonado en el tiempo, quedándose con modelos antiguos, pero vimos como es posible innovar en esta área con ayuda de programas digitales, modernizando así la industria del calzado nacional
 ### Distancia entre premisa y resultado
-En qué se parece y en qué se aleja el resultado de lo que planteamos al inicio.
+En un principio planteabamos como visibilizar el barrio victoria, la manufactura nacional y promover el producto nacional por sobre el importado. Finalmente se dejo de lado el querer visibilizar el barrio victoria, ya que notamos que fue la propia estructura orrganizacional de cada tienda dentro del barrio victoria la que los llevo a perder visibilidad ante el mercado actual, lo que nos llevo a crear un nuevo producto de calzado nacional utilizando tecnicas y tecnologia contemporaneas
 ### Cosas no conseguidas
-Qué no se logró y por qué.
+Diseñar una pagina web para promover el barrio victoria fue una idea que termino completamente descartada debido a la poca variedad y alto costo de productos que abundan en el barrio victoria, notamos que el impacto de haberse llevado a cabo hubiese sido nulo debido a la gran competencia que hay en el mercado: el fast fashion.
 ### Descubrimientos al trabajar
-Qué aprendimos y qué haríamos a continuación.
+La tecnología que se usa en chile para la producción de calzado nacional es bastante arcaica para la época y el personal que suele dedicarse al rubro es en general gente mayor, lo cual genera una brecha generacional entre la técnica moderna versus la tradicional. Una buena idea que se puede desprender de la investigación de este proyecto es la reparación entre dicha brecha generacional, creando nuevo sistemas y mecanismos de producción que no sean 100% digitales y tampoco 100% análogos, que optimicen el proceso de manufactura y que sean lo suficientemente intuitivos como para que alguien mayor se pueda adaptar y las nuevas generaciones se puedan interesar. 
 ## Uso de IA
 Declarar todo uso de IA. El grupo debe poder explicar cada línea del código que entrega.
 | Claude | Gratuita | Página Web | En un inicio se uso para crear la página web, pero esta se descarto y la página se hizo escribiendo el código en Visual studio |
 | Gemini | Gratuita | Resumen de la investigación | Se uso para resumir parte de la investigación, está fue modificada y leída por los integrantes asegurando que la información sea certera |
 ### Prompts utilizados
 #### Prompt 1
-> acá va el prompt
+> Para mi examen de taller, a mí y a mi grupo nos tocó calzado y tenemos que crear un calzado. Nuestra idea es que tenga un enfoque digital, que la construcción sea mayoritariamente digital https://ekimroyrp.github.io/251117_ShoeShaper/ https://github.com/ekimroyrp/251117_ShoeShaper algo como esto es el modelo de lo que queremos hacer, pero en vez de que cambie el noise, cambie el tamaño de la planta o de el alto del tacon por ejemplo.
 ### Código entregado por IA
 - [archivo](./entregables/codigo/): qué líneas o funciones entregó la IA y qué les modificamos.
 ## Referentes y bibliografía
 ### Referentes
 #### Nombre del referente
-Schmitt, C. (2023). *Zellerfeld*. Página Web, lnternet. <https://enlace.cl>
-Qué tomamos de este referente y en qué nos diferenciamos.
+- Schmitt, C. (2023). *Zellerfeld*. Página Web, lnternet. <https://enlace.cl>
+En este referente nos apoyamos bastante en lo que es la base o "horma" digital a partir de la cual se empieza a modelar un calzado en 3D. Nos diferenciamos principalmente en el nivel de personalización que ofrecemos. 
+
+- 251117_ShoeShaper. (s. f.). https://ekimroyrp.github.io/251117_ShoeShaper/.
+Nos fijamos bastante en su sistema de intervencion mediante la manipulación de slider pero nuestra gran diferencia es en la estética visual y que puntos del calzado personalizan nuestros sliders.
 ![referente](./imagenes/referente.png)
 ### Bibliografía
-- Apellido, N. (año). *Título del texto*. Editorial.
+- Garfias Arze, H. (2019). Diseño chileno, ¿un patrimonio en peligro?. Base Diseño E Innovación, 5(4), 120-125. https://revistas.udd.cl/index.php/BDI/article/view/312.
+  Propone rescatar el diseño mediante vicibilización.
+- Peralta, O. M. (2021). El diseño como trampa en Chile. Cuadernos del Centro de Estudios en Diseño y Comunicación. Ensayos, (134), 175-185. https://dialnet.unirioja.es/servlet/articulo?codigo=8371855.
+  Habla de historia y cultura en chile, el porque la sociedad actual valora mas el importado que el producto nacional.
+- Concha Riveros, C. E. (2022). Vinculación entre el diseño y la artesanía en Chile: una mirada a través de la historia.
+   procesos y  evolucion del diseño y la artesania en chile.
+- Cerda Solanes, F. A., Labraña Fuentealba, M. P., & Sarmiento Ortiz, A. P. (2023). Desarrollo de calzado con diseños en tendencia y anatómico Last Ground.
+https://repositorio.ugm.cl/bitstream/handle/20.500.12743/2548/ME.ICO%20%2830%29%202023.pdf?sequence=1&isAllowed=y
+  proyecto que busca la produccion y venta de una zapatilla que prioriza la funcion por sobre la estetica em chile.
