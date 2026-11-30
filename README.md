@@ -57,7 +57,7 @@ Una vez seleccionado el modelo deseado se orienta al usuario en la medicion de s
 Cuando el  usuario ya tiene sus parametros ideales procede a ajustar el modelo mediante la manipulacion de slider y a personalizar su apariencia.
 ### Realización
 Una vez personalizado el calzado, se imprime y se despacha el produccto hasta el usuario.
-![esquema general](./imagenes/esquema-general.png)
+![Texto alternativo](mgi/seis.jpeg)
 ### Bill of materials
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :--- | :--- | :---: | ---: | ---: | :--- |
@@ -141,14 +141,13 @@ Después se pensó en un zapato que enviara señal de ayuda a los contactos de e
 ### Imágenes
 |  |  |  |
 | - | - | - |
-| ![proceso](./mgi/dos.jpeg) | ![proceso](./imagenes/proceso01.jpg) | ![proceso](./imagenes/proceso02.jpg) |
-| ![proceso](./imagenes/proceso03.jpg) | ![proceso](./imagenes/proceso04.jpg) | ![proceso](./imagenes/proceso05.jpg) |
+| ![proceso](./mgi/dos.jpeg) |
 ## Resultado
 Finalmente se creó una página web en la cual puedes personalizar el zapato a tu gusto y acomodarlo a tu pie a la perfección. Este resuelve el problema de la falta de innovación y producción chilena
 | | |
 | - | - |
-| ![vista general](./imagenes/resultado00.jpg) | ![detalle](./imagenes/resultado01.jpg) |
-| ![en uso](./imagenes/resultado02.jpg) | ![montaje](./imagenes/resultado03.jpg) |
+| ![Texto alternativo](mgi/siete.jpeg) | 
+
 ## Conclusiones
 La producción de zapatos en Chile se encuentra abandonado en el tiempo, quedándose con modelos antiguos, pero vimos como es posible innovar en esta área con ayuda de programas digitales, modernizando así la industria del calzado nacional
 ### Distancia entre premisa y resultado
