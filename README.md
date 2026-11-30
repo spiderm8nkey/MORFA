@@ -35,7 +35,9 @@ Va dirigido principalmente a un público alternativo en busca de zapatos cómodo
 ## Contexto y problema
 ### Trabajo de campo
 En barrio Victoria nos encontramos con un lugar atrapado en el tiempo, lleno de tiendas de zapatos con un estilo anticuado. En este lugar hablamos con los vendedores, los cuales nos contaron que llevaban años trabajando ahí y que ha sido su profesión de por vida, nos decían que el lugar está casi que botado, qué va poca gente a comprar y que existe poca producción chilena actualmente.
-![trabajo de campo](./imagenes/campo.jpg)
+![Texto alternativo](mgi/tres.jpeg) ![Texto alternativo](mgi/cuatro.jpeg) ![Texto alternativo](mgi/cinco.jpeg)
+
+
 ### Problema u oportunidad
 La poca producción chilena y la poca innovación de zapatos nacionales afecta a los vendedores del barrio. Esto se ve en la cantidad de locales que están cerrando y el poco público que tienen.
 ### Objetivos
