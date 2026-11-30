@@ -45,47 +45,51 @@ Crear zapatos con un estilo propio y modificable por sección
 - **[ODS 5: Igualdad de género](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. Con la creación de zapatos unisex personalizables
 - **[ODS 9: Industria, innovación e infraestructura ](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. Debido a la innovación en la industria del calzado chilena
 ## Sistema
-### Esquema general
-Actores, componentes y relaciones, igual que en la ficha tabloide.
+### Interfaz
+El usuario ingresa a la pagina y se encuentra con imágenes y precios de los modelos disponibles. 
+### Medición
+Una vez seleccionado el modelo deseado se orienta al usuario en la medicion de sus parametros personales.
+### Aplicación
+Cuando el  usuario ya tiene sus parametros ideales procede a ajustar el modelo mediante la manipulacion de slider y a personalizar su apariencia.
 ![esquema general](./imagenes/esquema-general.png)
-### Esquema electrónico (si aplica)
-![esquema electrónico](./imagenes/esquema-electronico.png)
 ### Bill of materials
-Incluir también los materiales de fabricación y los equipos, como computador, cámara o proyector.
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :--- | :--- | :---: | ---: | ---: | :--- |
 | Filamento | TPU | 2 | $17.000 | $34.000 | https:// |
 | Computador | Acer | 1 | $1.069.990 | $1.069.990 | https://www.falabella.com/falabella-cl/product/17070604/Notebook-Gamer-Aspire-5-Laptop-A515-58GM-56XX-1-15.6%22-Intel-Core-I5-32GB-Ram-512GB-SSD-Acer-RTX-2050/17070604 |
 ## Software
-### Qué corre dónde
-Dejar solo las filas que correspondan.
 | Parte | Dónde corre | Lenguaje o herramienta | Archivo |
 | :--- | :--- | :--- | :--- |
-| Impresión 3D | Modelo Impresora | Arduino (C++) | [proyecto.ino](./entregables/codigo/proyecto/proyecto.ino) |
-| Reconocimiento de imagen | computador | Python | [main.py](./entregables/codigo/main.py) |
-| Interfaz | navegador | JS | [index.html](./entregables/codigo/index.html) |
+| Impresión 3D | Varias | Blender | .blend |
+| Interfaz | navegador | HTML, CSS | index.html |
 ### Dependencias
 | Librería o programa | Versión | Para qué se usa |
-| --- | --- | --- |
-| ... | ... | ... |
+| Blender  | 5.3  | Modelado 3D |
 ### Diagrama de flujo
-```mermaid
-flowchart TD
-    A([Inicio]) --> B[Preparar el sistema]
-    B --> C{¿Hay interacción?}
-    C -- Sí --> D[Responder]
-    C -- No --> E[Esperar]
-    D --> C
-    E --> C
-```
+
 ### Explicación del código
 Elegir los 3 bloques más importantes. No pegar el código completo.
 <!-- junto a las comillas, cambiar txt por el lenguaje: cpp, python, js, etc. -->
 #### Bloque 1
-```txt
-fragmento de código
+```HTML
+/* Navegación */
+header{position:sticky;top:0;z-index:50;height:var(--header);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(16px,4vw,48px);transition:box-shadow .3s}
+header.sombra{box-shadow:0 1px 0 #e4e1f0,0 8px 24px -16px rgba(49,46,92,.5)}
+nav{display:flex;gap:clamp(18px,4vw,56px)}
+nav.der{justify-content:flex-end}
+nav.movil{display:none}
+nav a{text-decoration:none;font-size:.95rem;font-weight:600;position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--acento);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav a:hover::after,nav a[aria-current=true]::after{transform:scaleX(1)}
+.logo{font-family:'Archivo',system-ui,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(1.5rem,3vw,2.1rem);text-decoration:none;letter-spacing:.01em}
+.burger{display:none;background:none;border:0;padding:10px;cursor:pointer;justify-self:end}
+.burger span{display:block;width:24px;height:2px;background:var(--tinta);margin:5px 0;transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
 ```
-Qué hace y por qué está hecho así.
+Parte elemental del código, aquí se determina la tipografía y el sistema de navegación al momento de hacer scroll, parte esencial con gran impacto en la experiencia del usuario.
 #### Bloque 2
 ```txt
 fragmento de código
