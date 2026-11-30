@@ -157,9 +157,8 @@ Diseñar una pagina web para promover el barrio victoria fue una idea que termin
 ### Descubrimientos al trabajar
 La tecnología que se usa en chile para la producción de calzado nacional es bastante arcaica para la época y el personal que suele dedicarse al rubro es en general gente mayor, lo cual genera una brecha generacional entre la técnica moderna versus la tradicional. Una buena idea que se puede desprender de la investigación de este proyecto es la reparación entre dicha brecha generacional, creando nuevo sistemas y mecanismos de producción que no sean 100% digitales y tampoco 100% análogos, que optimicen el proceso de manufactura y que sean lo suficientemente intuitivos como para que alguien mayor se pueda adaptar y las nuevas generaciones se puedan interesar. 
 ## Uso de IA
-Declarar todo uso de IA. El grupo debe poder explicar cada línea del código que entrega.
-| Claude | Gratuita | Página Web | En un inicio se uso para crear la página web, pero esta se descarto y la página se hizo escribiendo el código en Visual studio |
-| Gemini | Gratuita | Resumen de la investigación | Se uso para resumir parte de la investigación, está fue modificada y leída por los integrantes asegurando que la información sea certera |
+- | Claude | Gratuita | Página Web | En un inicio se uso para crear la página web, pero esta se descarto y la página se hizo escribiendo el código en Visual studio |
+- | Gemini | Gratuita | Resumen de la investigación | Se uso para resumir parte de la investigación, está fue modificada y leída por los integrantes asegurando que la información sea certera |
 ### Prompts utilizados
 #### Prompt 1
 > Para mi examen de taller, a mí y a mi grupo nos tocó calzado y tenemos que crear un calzado. Nuestra idea es que tenga un enfoque digital, que la construcción sea mayoritariamente digital https://ekimroyrp.github.io/251117_ShoeShaper/ https://github.com/ekimroyrp/251117_ShoeShaper algo como esto es el modelo de lo que queremos hacer, pero en vez de que cambie el noise, cambie el tamaño de la planta o de el alto del tacon por ejemplo.
