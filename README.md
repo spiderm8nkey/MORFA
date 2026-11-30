@@ -10,17 +10,13 @@ Página web que personaliza y ajusta un modelo de zapato parametrico para todo t
 ### Integrantes
 | Nombre | GitHub | Rol |
 | :--- | :--- | :--- |
-| Luna Cornejo | [usuario-github](https://github.com/usuario-github) | Diseño gráfico, dibujo de zapatos e investigación |
-| Franco Moya | [usuario-github](https://github.com/usuario-github) | Investigación y modelo de negocio |
+| Luna Cornejo | [usuario-github](https://github.com/lunacornejo-arch) | Diseño gráfico, dibujo de zapatos e investigación |
+| Franco Moya | [usuario-github](https://github.com/spiderm8nkey/) | Investigación y modelo de negocio |
 | Amanda Severino | [usuario-github](https://github.com/usuario-github) | Diseño gráfico e investigación |
 | Maximiliano Tasso | [usuario-github](https://github.com/usuario-github) | Código y electronica |
-### Entregables
-- [Video](https://youtube.com/)
-- [Ficha tabloide](./entregables/ficha-tabloide.pdf)
-- [Código](./entregables/codigo/)
 ## Concepto
-**Concepto aplicado**: el concepto que hila todo el proyecto y cómo se ve en sus decisiones.
-Personalización 
+**personalización**: Según el Diccionario de la lengua española (RAE) y también la perspectiva en la que como grupo adoptamos el concepto; Es la acción y el efecto de adaptar algo a las características, gustos, necesidades o comportamientos de una persona o grupo específico. 
+El concepto "personalización" es la esencia de este proyecto, si no existe personalización este no existiria y no tendriamos forma de llegar al usuario ni el a nosotros.
 ### Descripción
 Plataforma web que te permite personalizar y ajustar un zapato elegido por ti, para finalmente ser impreso en 3D
 ### Implementación
