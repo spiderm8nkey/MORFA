@@ -139,7 +139,7 @@ Después se pensó en un zapato que enviara señal de ayuda a los contactos de e
 ### Imágenes
 |  |  |  |
 | - | - | - |
-| ![proceso](./mgi/dos.jpg) | ![proceso](./imagenes/proceso01.jpg) | ![proceso](./imagenes/proceso02.jpg) |
+| ![proceso](./mgi/dos.jpeg) | ![proceso](./imagenes/proceso01.jpg) | ![proceso](./imagenes/proceso02.jpg) |
 | ![proceso](./imagenes/proceso03.jpg) | ![proceso](./imagenes/proceso04.jpg) | ![proceso](./imagenes/proceso05.jpg) |
 ## Resultado
 Finalmente se creó una página web en la cual puedes personalizar el zapato a tu gusto y acomodarlo a tu pie a la perfección. Este resuelve el problema de la falta de innovación y producción chilena
