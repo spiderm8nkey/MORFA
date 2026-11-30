@@ -63,7 +63,6 @@ Cuando el  usuario ya tiene sus parametros ideales procede a ajustar el modelo m
 | Impresión 3D | Varias | Blender | .blend |
 | Interfaz | navegador | HTML, CSS | index.html |
 ### Dependencias
-| Librería o programa | Versión | Para qué se usa |
 | Blender  | 5.3  | Modelado 3D |
 ### Diagrama de flujo
 
@@ -71,7 +70,7 @@ Cuando el  usuario ya tiene sus parametros ideales procede a ajustar el modelo m
 Elegir los 3 bloques más importantes. No pegar el código completo.
 <!-- junto a las comillas, cambiar txt por el lenguaje: cpp, python, js, etc. -->
 #### Bloque 1
-```HTML
+```.js
 /* Navegación */
 header{position:sticky;top:0;z-index:50;height:var(--header);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(16px,4vw,48px);transition:box-shadow .3s}
 header.sombra{box-shadow:0 1px 0 #e4e1f0,0 8px 24px -16px rgba(49,46,92,.5)}
@@ -91,15 +90,43 @@ nav a:hover::after,nav a[aria-current=true]::after{transform:scaleX(1)}
 ```
 Parte elemental del código, aquí se determina la tipografía y el sistema de navegación al momento de hacer scroll, parte esencial con gran impacto en la experiencia del usuario.
 #### Bloque 2
-```txt
-fragmento de código
+```.js
+/* Medidas */
+#medidas{background:var(--lila);padding-bottom:clamp(32px,5vw,56px)}
+#medidas .banda{padding-bottom:.4em}
+.intro-med{max-width:56ch;margin:6px auto 0;padding:0 16px;text-align:center;color:#fff;font-size:1rem}
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1240px;margin:clamp(20px,3vw,32px) auto 0;padding:0 clamp(16px,4vw,32px)}
+.tarjeta{display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;background:#fff;border:0;padding:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.tarjeta:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(49,46,92,.75)}
+.tarjeta .fig{position:relative;display:block;height:180px}
+.tarjeta .fig img{position:absolute;inset:14px 14px 0;width:calc(100% - 28px);height:calc(100% - 14px);object-fit:contain}
+.tarjeta .tx{display:flex;flex-direction:column;flex:1;padding:12px 20px 20px}
+.tarjeta b{font-size:3.4rem;line-height:1;color:var(--acento)}
+.tarjeta h3{margin:6px 0;font-size:1.05rem}
+.tarjeta p{margin:0 0 16px;font-size:.93rem}
+.tarjeta .mas{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.9rem;color:var(--acento)}
+.tarjeta .mas::after{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font-weight:400;line-height:1}
+
 ```
-Qué hace y por qué está hecho así.
+Sector del código que distruye imágenes las cuales están destinadas a orientar al usuario con la medición de sus pies de forma clara y sintetizada.
 #### Bloque 3
-```txt
-fragmento de código
+```.js
+/* Catálogo */
+.banda{margin:0;text-align:center;color:#fff;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;padding:.32em 0 .28em}
+#coleccion .banda{background:var(--noche)}
+.escena{position:relative;height:clamp(360px,48vw,470px);background:var(--ciruela);overflow:hidden}
+.it{position:absolute;left:50%;top:6%;width:clamp(200px,34vw,380px);transition:transform .8s cubic-bezier(.3,.7,.2,1),opacity .8s}
+.it::after{content:"";position:absolute;left:6%;right:6%;bottom:-4%;height:13%;background:#8978cf;opacity:.55;filter:blur(9px);border-radius:50%;z-index:-1}
+.pie{position:absolute;left:0;right:0;bottom:16px;text-align:center}
+.nombre{font-size:2rem;color:#fff;text-shadow:3px 3px 0 #7466B8;margin:0 0 6px}
+.puntos{display:flex;justify-content:center;gap:8px}
+.puntos button{width:11px;height:11px;border-radius:50%;border:0;padding:0;background:#fff;opacity:.5;cursor:pointer;transition:opacity .2s,transform .2s}
+.puntos button[aria-current=true]{opacity:1;transform:scale(1.25)}
+.sig{position:absolute;right:clamp(12px,3vw,36px);bottom:14px;background:none;border:0;cursor:pointer;padding:8px}
+.sig svg{width:84px;height:14px;display:block;stroke:#312E5C;transition:transform .2s}
+.sig:hover svg{transform:translateX(6px)}
 ```
-Qué hace y por qué está hecho así.
+En esta pare del código hay un carrusel de imágenes en sentido horizontal que tiene por finalidad presentar un catalogo de diseños personalizables al usuario. 
 ## Proceso
 ### Etapa inicial
 Primero se pensó en una alfombra que haría contacto al ser pisada por varias personas, este se descartó ya que los profesores querían que hiciéramos calzado
