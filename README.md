@@ -10,8 +10,8 @@ Zapato parametrico para todo tipo de usuario que personaliza y ajusta el modelo 
 ### Integrantes
 | Nombre | GitHub | Rol |
 | :--- | :--- | :--- |
-| Luna Cornejo | [usuario-github](https://github.com/lunacornejo-arch) | Diseño gráfico, dibujo de zapatos e investigación |
-| Franco Moya | [usuario-github](https://github.com/spiderm8nkey/) | Investigación y modelo de negocio |
+| Luna Cornejo | [https://github.com/lunacornejo-arch](https://github.com/lunacornejo-arch) | Diseño gráfico, dibujo de zapatos e investigación |
+| Franco Moya | [https://github.com/spiderm8nkey/](https://github.com/spiderm8nkey/) | Investigación y modelo de negocio |
 | Amanda Severino | [usuario-github](https://github.com/usuario-github) | Diseño gráfico e investigación |
 | Maximiliano Tasso | [usuario-github](https://github.com/usuario-github) | Código y electronica |
 ## Concepto
