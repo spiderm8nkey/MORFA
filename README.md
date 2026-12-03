@@ -44,8 +44,8 @@ La poca producción chilena y la poca innovación de zapatos nacionales afecta a
 Accesibilidad al modificar el zapato a tu talla
 Crear zapatos con un estilo propio y modificable por sección
 ### Objetivos de Desarrollo Sostenible
-- **[ODS 5: Igualdad de género](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. Con la creación de zapatos unisex personalizables
-- **[ODS 9: Industria, innovación e infraestructura ](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/)**. Debido a la innovación en la industria del calzado chilena
+- **[ODS 5: Igualdad de género](https://www.un.org/sustainabledevelopment/es/gender-equality/)**. Con la creación de zapatos unisex personalizables
+- **[ODS 9: Industria, innovación e infraestructura ](https://www.un.org/sustainabledevelopment/es/infrastructure/)**. Debido a la innovación en la industria del calzado chilena
 ## Sistema
 ![Texto alternativo](mgi/uno.png)
 
