@@ -47,7 +47,7 @@ Crear zapatos con un estilo propio y modificable por sección
 - **[ODS 5: Igualdad de género](https://www.un.org/sustainabledevelopment/es/gender-equality/)**. Con la creación de zapatos unisex personalizables
 - **[ODS 9: Industria, innovación e infraestructura ](https://www.un.org/sustainabledevelopment/es/infrastructure/)**. Debido a la innovación en la industria del calzado chilena
 ## Sistema
-![Texto alternativo](mgi/uno.png)
+![Texto alternativo](mgi/uo.png)
 
 ### Interfaz
 El usuario ingresa a la pagina y se encuentra con imágenes y precios de los modelos disponibles. 
