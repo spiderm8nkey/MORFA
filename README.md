@@ -61,7 +61,7 @@ Una vez personalizado el calzado, se imprime y se despacha el produccto hasta el
 ### Bill of materials
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :--- | :--- | :---: | ---: | ---: | :--- |
-| Filamento | TPU | 2 | $17.000 | $34.000 | https:// |
+| Filamento | TPU | 2 | $17.000 | $34.000 | https://www.todotoner.cl/impresoras/impresoras-3d/filamentos/tpu-1kg-verde-elegoo |
 | Computador | Acer | 1 | $1.069.990 | $1.069.990 | https://www.falabella.com/falabella-cl/product/17070604/Notebook-Gamer-Aspire-5-Laptop-A515-58GM-56XX-1-15.6%22-Intel-Core-I5-32GB-Ram-512GB-SSD-Acer-RTX-2050/17070604 |
 ## Software
 | Parte | Dónde corre | Lenguaje o herramienta | Archivo |
