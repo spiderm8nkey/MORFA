@@ -12,8 +12,8 @@ Zapato parametrico para todo tipo de usuario que personaliza y ajusta el modelo 
 | :--- | :--- | :--- |
 | Luna Cornejo | [https://github.com/lunacornejo-arch](https://github.com/lunacornejo-arch) | Diseño gráfico, dibujo de zapatos e investigación |
 | Franco Moya | [https://github.com/spiderm8nkey/](https://github.com/spiderm8nkey/) | Investigación y modelo de negocio |
-| Amanda Severino | [usuario-github](https://github.com/usuario-github) | Diseño gráfico e investigación |
-| Maximiliano Tasso | [usuario-github](https://github.com/usuario-github) | Código y electronica |
+| Amanda Severino | [https://github.com/amandita-kat](https://github.com/amandita-kat) | Diseño gráfico e investigación |
+| Maximiliano Tasso | [https://github.com/maximilianotasso-gif](https://github.com/maximilianotasso-gif) | Código y electronica |
 ## Concepto
 **personalización**: Según el Diccionario de la lengua española (RAE) y también la perspectiva en la que como grupo adoptamos el concepto; Es la acción y el efecto de adaptar algo a las características, gustos, necesidades o comportamientos de una persona o grupo específico. 
 El concepto "personalización" es la esencia de este proyecto, si no existe personalización este no existiria y no tendriamos forma de llegar al usuario ni el a nosotros.
