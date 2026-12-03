@@ -168,7 +168,7 @@ La tecnología que se usa en chile para la producción de calzado nacional es ba
 ## Referentes y bibliografía
 ### Referentes
 #### Nombre del referente
-- Schmitt, C. (2023). *Zellerfeld*. Página Web, lnternet. <https://enlace.cl>
+- Schmitt, C. (2023). *Zellerfeld*. Página Web, lnternet. <https://www.zellerfeld.com/>
 En este referente nos apoyamos bastante en lo que es la base o "horma" digital a partir de la cual se empieza a modelar un calzado en 3D. Nos diferenciamos principalmente en el nivel de personalización que ofrecemos. 
 
 - 251117_ShoeShaper. (s. f.). https://ekimroyrp.github.io/251117_ShoeShaper/.
