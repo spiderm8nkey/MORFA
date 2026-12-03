@@ -174,7 +174,7 @@ En este referente nos apoyamos bastante en lo que es la base o "horma" digital a
 
 - 251117_ShoeShaper. (s. f.). https://ekimroyrp.github.io/251117_ShoeShaper/.
 Nos fijamos bastante en su sistema de intervencion mediante la manipulación de slider pero nuestra gran diferencia es en la estética visual y que puntos del calzado personalizan nuestros sliders.
-![referente](./imagenes/referente.png)
+![Texto alternativo](mgi/nueve.png)
 ### Bibliografía
 - Garfias Arze, H. (2019). Diseño chileno, ¿un patrimonio en peligro?. Base Diseño E Innovación, 5(4), 120-125. https://revistas.udd.cl/index.php/BDI/article/view/312.
   Propone rescatar el diseño mediante vicibilización.
