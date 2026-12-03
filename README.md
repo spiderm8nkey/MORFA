@@ -163,13 +163,14 @@ La tecnología que se usa en chile para la producción de calzado nacional es ba
 #### Prompt 1
 > Para mi examen de taller, a mí y a mi grupo nos tocó calzado y tenemos que crear un calzado. Nuestra idea es que tenga un enfoque digital, que la construcción sea mayoritariamente digital https://ekimroyrp.github.io/251117_ShoeShaper/ https://github.com/ekimroyrp/251117_ShoeShaper algo como esto es el modelo de lo que queremos hacer, pero en vez de que cambie el noise, cambie el tamaño de la planta o de el alto del tacon por ejemplo.
 ### Código entregado por IA
-- [Ver morfa_home.html](mgi/morfa_home%20.html)
+- [Ver morfa_home.html](mgi/morfa_home%20.html) 
 - [Ver sole_sys.html](mgi/sole_sys%20.html)
 ## Referentes y bibliografía
 ### Referentes
 #### Nombre del referente
 - Schmitt, C. (2023). *Zellerfeld*. Página Web, lnternet. <https://www.zellerfeld.com/>
-En este referente nos apoyamos bastante en lo que es la base o "horma" digital a partir de la cual se empieza a modelar un calzado en 3D. Nos diferenciamos principalmente en el nivel de personalización que ofrecemos. 
+En este referente nos apoyamos bastante en lo que es la base o "horma" digital a partir de la cual se empieza a modelar un calzado en 3D. Nos diferenciamos principalmente en el nivel de personalización que ofrecemos.
+![Texto alternativo](mgi/ocho.png)
 
 - 251117_ShoeShaper. (s. f.). https://ekimroyrp.github.io/251117_ShoeShaper/.
 Nos fijamos bastante en su sistema de intervencion mediante la manipulación de slider pero nuestra gran diferencia es en la estética visual y que puntos del calzado personalizan nuestros sliders.
