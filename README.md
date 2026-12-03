@@ -147,7 +147,7 @@ Finalmente se creó una página web en la cual puedes personalizar el zapato a t
 | | |
 | - | - |
 | ![Texto alternativo](mgi/siete.png) | 
- - [https://MORFA.com/](file:///C:/Users/frrra/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/E2315B0A570EC6E462BCFEFEDECC6A930282CC2C/transfers/2026-48/morfa_home%20(1).html)
+ - [file:///C:/Users/frrra/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/E2315B0A570EC6E462BCFEFEDECC6A930282CC2C/transfers/2026-48/morfa_home%20(1).html](file:///C:/Users/frrra/AppData/Local/Packages/5319275A.WhatsAppDesktop_cv1g1gvanyjgm/LocalState/sessions/E2315B0A570EC6E462BCFEFEDECC6A930282CC2C/transfers/2026-48/morfa_home%20(1).html)
 
 ## Conclusiones
 La producción de zapatos en Chile se encuentra abandonado en el tiempo, quedándose con modelos antiguos, pero vimos como es posible innovar en esta área con ayuda de programas digitales, modernizando así la industria del calzado nacional
